@@ -1,58 +1,76 @@
-<h1 align="center">Hi, I'm Kyrillos Kailidis 👋</h1>
+# Hi, I'm Kyrillos Kailidis 👋
 
-<p align="center">
-Software Engineer | Computer Vision & Machine Learning | MSc Computer Science & Engineering
-</p>
+I'm a Computer Science & Engineering graduate with an **Integrated Master's degree from the University of Ioannina, Greece**.
 
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
-</p>
+I enjoy building software solutions, developing backend systems, and exploring machine learning technologies. My experience includes full-stack web applications, search engines, compilers, and AI-powered systems developed through academic and personal projects.
+
+My diploma thesis, **StarCell**, led to a peer-reviewed scientific publication at IC-DSP 2025 (IEEE Xplore).
+
+I'm currently open to software engineering opportunities where I can contribute to real-world projects, collaborate with experienced teams, and continue developing my technical expertise.
 
 ---
 
-### About Me
+## 🛠️ Technical Skills
 
-- 🎓 MSc in Computer Science & Engineering, University of Ioannina, Greece
-- 🔬 My diploma thesis, **StarCell**, was published and peer-reviewed at **IC-DSP 2025 (IEEE Xplore)**
-- 🪖 Finished greek mandatory military service
-- 💻 Interested in software engineering, computer vision, and machine learning
-- 🌍 Looking for **remote / hybrid roles** across Greece and the EU
+**Programming Languages:** Python, Java, SQL, JavaScript
+
+**Backend & Web:** Spring Boot, Spring Security, Django, REST APIs, HTML, CSS, Thymeleaf, Apache Lucene
+
+**Databases:** MySQL, SQLite
+
+**Machine Learning & Data:** TensorFlow, PyTorch, Scikit-learn, OpenCV, NumPy, Pandas, NLP, Computer Vision
+
+**Development Tools:** Git, GitHub, Docker, Docker Compose, Maven, Gradle, GitHub Actions, JUnit, PyTest, Linux
 
 ---
 
-### 📄 Published Research
+## 🚀 Featured Projects
+
+### [StarCell — Biomedical Image Analysis](https://github.com/akiskailidis/StarCell-Showcase)
+
+A Django-based web platform for automated cell nucleus segmentation using deep learning and StarDist.
+
+- Integrated machine learning models into a full-stack web application.
+- Trained and evaluated 12 models on 3,500 microscopy images.
+- Achieved up to 94% precision and 98% recall.
+- Research published at IC-DSP 2025.
+
+**Technologies:** Python, Django, TensorFlow, JavaScript, Bootstrap
+
+### [Scientific Article Search Engine](https://github.com/akiskailidis/ScientificArticleSearchEngine)
+
+A full-stack search application for scientific articles featuring relevance-ranked search, filtering, sorting, pagination, and result highlighting.
+
+**Technologies:** Java, Spring Boot, Apache Lucene, Thymeleaf
+
+### [Online Bookstore Application](https://github.com/akiskailidis/OnlineBookTraidingApplication)
+
+A team-developed web application for book exchange, featuring authentication, backend business logic, and modular search and recommendation functionality.
+
+**Technologies:** Java, Spring Boot, Spring Security
+
+### [cpy Compiler for RISC-V](https://github.com/akiskailidis/cpy-compiler-for-RISCV)
+
+A compiler for a custom programming language that translates source code into RISC-V assembly, implementing lexical analysis, recursive-descent parsing, symbol tables, and backpatching.
+
+**Technology:** Python
+
+---
+
+## 📄 Published Research
 
 **StarCell: A Web Platform for Efficient Cell Segmentation and Analysis**
-IC-DSP 2025 · IEEE Xplore
-[Read the paper →](https://ieeexplore.ieee.org/document/11074993)
+
+K. Kailidis, M. E. Plissiti, C. Nikou
+
+IC-DSP 2025 — IEEE Xplore
+
+[Read the publication](https://ieeexplore.ieee.org/document/11118900)
 
 ---
 
-### 🚀 Featured Projects
+## 📫 Connect With Me
 
-| Project | Description |
-|---|---|
-| [**StarCell**](https://github.com/akiskailidis/StarCell-Showcase) | Web platform for automated cell nucleus segmentation using deep learning (StarDist). Published research. |
-| [**cpy Compiler for RISC-V**](https://github.com/akiskailidis/cpy-compiler-for-RISCV) | Full compiler translating a custom language into working RISC-V assembly, using syntax-directed translation and backpatching. |
-| [**Scientific Article Search Engine**](https://github.com/akiskailidis/ScientificArticleSearchEngine) | Full-stack search engine over scientific articles using Spring Boot and Apache Lucene. |
-| [**NLP Citation Link Prediction**](https://github.com/akiskailidis/NLP-Citation-Link-Prediction) | Machine learning model predicting citation links between academic papers. |
-
----
-
-### 🛠️ Skills
-
-**Languages:** Python, Java, SQL, JavaScript
-**Backend & Web:** Spring Boot, Django, REST APIs, HTML, CSS
-**ML & Data:** Machine Learning, Computer Vision, NLP, Neural Networks, TensorFlow
-**Tools:** Git, Docker, GitHub Actions, JUnit, PyTest, Linux
-
----
-
-### 📫 Contact
-
-[![Email](https://img.shields.io/badge/Email-akiskailidis1%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:akiskailidis1@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kyrillos%20Kailidis-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyrillos-kailidis-9ba034370/)
+- **LinkedIn:** [Kyrillos Kailidis](https://www.linkedin.com/in/kyrillos-kailidis-9ba034370/)
+- **Email:** akiskailidis1@gmail.com
+- **Location:** Greece
